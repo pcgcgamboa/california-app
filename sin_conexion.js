@@ -1,7 +1,7 @@
 // Copia en el aparato de los archivos de la app, para abrirla sin conexión.
 // herramientas/compilar_web.py pone la versión y la lista. Una versión nueva se
 // descarga completa y se usa la próxima vez que se abra la app.
-const VERSION = 'e339f512ef8d';
+const VERSION = 'fd52704e0724';
 const ARCHIVOS = ["./", "assets/AssetManifest.bin", "assets/AssetManifest.bin.json", "assets/FontManifest.json", "assets/NOTICES", "assets/assets/fuentes/Roboto-Bold.ttf", "assets/assets/fuentes/Roboto-Regular.ttf", "assets/colon/Colon-400.ttf", "assets/colon/Colon-700.ttf", "assets/colon/LICENSE.txt", "assets/fonts/MaterialIcons-Regular.otf", "assets/fonts/fallback/Roboto-Regular.ttf", "assets/packages/cupertino_icons/assets/CupertinoIcons.ttf", "assets/packages/material_ui/shaders/ink_sparkle.frag", "assets/shaders/ink_sparkle.frag", "assets/shaders/stretch_effect.frag", "canvaskit/canvaskit.js", "canvaskit/canvaskit.wasm", "favicon.png", "flutter.js", "flutter.js.map", "flutter_bootstrap.js", "icons/Icon-192.png", "icons/Icon-512.png", "icons/Icon-maskable-192.png", "icons/Icon-maskable-512.png", "icons/apple-touch-icon.png", "main.dart.js", "manifest.json", "sqlite3.wasm", "version.json", "zxing/LICENSE.txt", "zxing/index.js", "zxing/zxing_reader.wasm"];
 const PREFIJO = 'california-';
 
